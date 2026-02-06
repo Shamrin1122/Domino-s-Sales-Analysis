@@ -1,4 +1,4 @@
-Domino’s Pizza Nigeria Sales Dashboard (Power BI Project)
+#Domino’s Pizza Nigeria Sales Dashboard (Power BI Project)
 
 Project Overview
 This project presents a Power BI interactive dashboard built using sales and operations data for Domino’s Pizza branches in Nigeria. The dataset covers two weeks of transactional sales data, daily sales targets, and product-level target figures.The report enables stakeholders to monitor business performance, identify growth opportunities, detect underperformance early, and optimize operational and sales strategies through visual analytics.
