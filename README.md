@@ -1,10 +1,10 @@
-#Domino’s Pizza Nigeria Sales Dashboard (Power BI Project)
+# Domino’s Pizza Nigeria Sales Dashboard (Power BI Project)
 
-Project Overview
+## Project Overview
 This project presents a Power BI interactive dashboard built using sales and operations data for Domino’s Pizza branches in Nigeria. The dataset covers two weeks of transactional sales data, daily sales targets, and product-level target figures.The report enables stakeholders to monitor business performance, identify growth opportunities, detect underperformance early, and optimize operational and sales strategies through visual analytics.
 
 
-The dataset contains:
+## The dataset contains:
 
 * Branch-level sales transactions (two-week period)
 * Daily sales target figures per branch
@@ -13,7 +13,7 @@ The dataset contains:
 * Branch location and regional identifiers
 
 
-KPIs
+## KPIs
 Highlights top-performing branches by revenue
 Tracks daily and weekly sales performance against targets
 Measures product-wise sales volume and revenue contribution
@@ -22,7 +22,7 @@ Compares actual sales vs target performance
 Identifies high-performing and underperforming branches
 Evaluates product performance against set targets
 
-Process
+## Process
 
 * Cleaned and validated datasets to ensure data accuracy and consistency
 * Standardized data types, formats, and categorical values
@@ -31,7 +31,7 @@ Process
 * Designed interactive dashboards using slicers, filters, and drill-through features
 * Structured reports for management-level, branch-level, and product-level analysis
 
-Holistic Data Analysis
+## Analysis
 
 1. Descriptive Analysis
    
@@ -60,12 +60,12 @@ Holistic Data Analysis
 * Historical target data can support predictive target-setting and demand forecasting
 
 
-Project Insights
+## Project Insights
 Sales performance is concentrated in a few high-performing branches
 A small number of products generate the majority of revenue
 Target achievement is driven primarily by customer demand patterns
 Regional variation strongly influences sales outcomes
 Product mix optimization can significantly improve overall performance
 
-Conclusion
+## Conclusion
 This Power BI dashboard provides a complete analytical framework for Domino’s Pizza Nigeria by integrating descriptive, diagnostic, and predictive analytics into a single reporting system. It enables business owners to monitor performance, understand drivers of success and failure, forecast future trends, and make data-driven strategic decisions.
